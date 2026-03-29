@@ -1,0 +1,16 @@
+#gameboard {
+    position: relative;
+    display: flex;
+    transform-origin: top right;
+    justify-content: flex-end;
+    scale: 0.8;
+}
+
+.hexagon {
+    position: absolute;
+}
+
+#about{
+    text-align: center;
+    margin: 0 auto;
+}
